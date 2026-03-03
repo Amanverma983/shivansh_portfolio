@@ -14,21 +14,24 @@ const projects = [
     category: 'Full-Stack Dev',
     tech: ['React', 'Stripe', 'Tailwind'],
     image: Advocate,
-    desc: 'A Professional Advocate Dashboard. You can know about your right',
+    desc: 'A Professional Advocate Dashboard. You can know about your right. Group Of Certified Law Professionals',
+    extractLink: "https://advocate-pink.vercel.app/"
   },
   {
     title: 'Freindly Farmer',
     category: 'Data Visualization',
     tech: ['React', 'D3.js', 'Supabase'],
     image: Farmer,
-    desc: 'Real-time data dashboard with interactive visualizations and predictive analytics capabilities.',
+    desc: 'Transparent, tamper-proof agri-supply chain records with trust and traceability.',
+    extractLink: "https://friendly-farmer.vercel.app/"
   },
   {
     title: 'Printable Store',
     category: 'Full-Stack Dev',
     tech: ['React', 'Node.js', 'Socket.io'],
     image: Printable,
-    desc: 'A modern social media application where you print custom designs and dynamic content feeds.',
+    desc: 'Preserve Your Precious Moments with Elegance',
+    extractLink: "https://wedding-album-store.vercel.app/"
   },
 ];
 
@@ -133,15 +136,16 @@ export function CaseFiles() {
 
                 <div className="flex items-center justify-between pt-10 border-t border-white/5">
                   <div className="flex gap-5">
-                    <motion.a
+                    {/* <motion.a
                       href="#"
                       whileHover={{ y: -5, color: '#c5a059' }}
                       className="w-14 h-14 rounded-full bg-[#050505] border border-white/5 flex items-center justify-center text-[#f5f2ed]/20 hover:border-[#c5a059]/30 transition-all duration-500"
                     >
                       <Github className="w-5 h-5" />
-                    </motion.a>
+                    </motion.a> */}
                     <motion.a
-                      href="#"
+                      href={project.extractLink}
+                      target='blank'
                       whileHover={{ y: -5, color: '#c5a059' }}
                       className="w-14 h-14 rounded-full bg-[#050505] border border-white/5 flex items-center justify-center text-[#f5f2ed]/20 hover:border-[#c5a059]/30 transition-all duration-500"
                     >
