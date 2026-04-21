@@ -1,5 +1,5 @@
 import type {Metadata} from 'next';
-import { Cormorant_Garamond, Inter } from 'next/font/google';
+import { Cormorant_Garamond, Inter, Great_Vibes } from 'next/font/google';
 import './globals.css';
 
 const cormorant = Cormorant_Garamond({
@@ -13,17 +13,24 @@ const inter = Inter({
   variable: '--font-sans',
 });
 
+const greatVibes = Great_Vibes({
+  weight: '400',
+  subsets: ['latin'],
+  variable: '--font-cursive',
+});
+
 export const metadata: Metadata = {
-  title: 'Inder Dev | AI & Full-Stack Developer',
-  description: 'Portfolio of Inder Dev, an AI & Machine Learning enthusiast and MERN Stack Developer based in Delhi, India.',
+  title: 'Shivansh | AI & Full-Stack Developer',
+  description: 'Portfolio of Shivansh, a Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning, based in Noida, India.',
 };
 
 export default function RootLayout({children}: {children: React.ReactNode}) {
   return (
-    <html lang="en" className={`${cormorant.variable} ${inter.variable} scroll-smooth`}>
-      <body suppressHydrationWarning className="bg-[#050505] text-[#f5f2ed] antialiased selection:bg-[#c5a059] selection:text-black overflow-x-hidden">
+    <html lang="en" className={`${cormorant.variable} ${inter.variable} ${greatVibes.variable} scroll-smooth`}>
+      <body suppressHydrationWarning className="bg-[#050505] text-[#f5f2ed] antialiased selection:bg-[#0ea5e9] selection:text-black overflow-x-hidden">
         {children}
       </body>
     </html>
   );
 }
+

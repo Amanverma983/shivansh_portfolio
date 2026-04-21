@@ -17,18 +17,18 @@ import {
 } from 'lucide-react';
 
 const skills = [
-  { name: 'React.js', icon: Layout, color: '#c5a059' },
-  { name: 'Redux.js', icon: Zap, color: '#c5a059' },
-  { name: 'JavaScript', icon: Code2, color: '#c5a059' },
-  { name: 'Python', icon: Cpu, color: '#c5a059' },
-  { name: 'n8n', icon: Zap, color: '#c5a059' },
-  { name: 'Node.js', icon: Server, color: '#c5a059' },
-  { name: 'MongoDB', icon: Database, color: '#c5a059' },
-  { name: 'Next.js', icon: Zap, color: '#c5a059' },
-  { name: 'TypeScript', icon: Code2, color: '#c5a059' },
-  { name: 'Tailwind', icon: Wind, color: '#c5a059' },
-  { name: 'Docker', icon: Box, color: '#c5a059' },
-  { name: 'Cloud', icon: Globe, color: '#c5a059' },
+  { name: 'Python', icon: Cpu, color: '#0ea5e9' },
+  { name: 'SQL', icon: Database, color: '#0ea5e9' },
+  { name: 'JavaScript', icon: Code2, color: '#0ea5e9' },
+  { name: 'HTML/CSS', icon: Layout, color: '#0ea5e9' },
+  { name: 'NumPy', icon: Zap, color: '#0ea5e9' },
+  { name: 'Pandas', icon: Database, color: '#0ea5e9' },
+  { name: 'Scikit-learn', icon: Cpu, color: '#0ea5e9' },
+  { name: 'Matplotlib', icon: Zap, color: '#0ea5e9' },
+  { name: 'Seaborn', icon: Wind, color: '#0ea5e9' },
+  { name: 'PostgreSQL', icon: Database, color: '#0ea5e9' },
+  { name: 'Firebase', icon: Cloud, color: '#0ea5e9' },
+  { name: 'GCP', icon: Globe, color: '#0ea5e9' },
 ];
 
 export function Skills() {
@@ -38,7 +38,7 @@ export function Skills() {
       <motion.div
         animate={{ scale: [1, 1.15, 1], opacity: [0.3, 0.5, 0.3] }}
         transition={{ duration: 8, repeat: Infinity, ease: 'easeInOut' }}
-        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1000px] h-[1000px] border border-[#c5a059]/10 rounded-full pointer-events-none"
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1000px] h-[1000px] border border-[#0ea5e9]/10 rounded-full pointer-events-none"
       />
       
       <div className="max-w-6xl mx-auto space-y-20 relative z-10">
@@ -47,7 +47,7 @@ export function Skills() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="font-sans text-[11px] tracking-[0.4em] text-[#c5a059] uppercase font-semibold"
+            className="font-sans text-[11px] tracking-[0.4em] text-[#0ea5e9] uppercase font-semibold"
           >
             Technical Arsenal
           </motion.div>
@@ -58,7 +58,7 @@ export function Skills() {
             transition={{ delay: 0.1 }}
             className="text-5xl md:text-7xl font-serif font-light text-[#f5f2ed]"
           >
-            TECH <span className="italic text-[#c5a059]">STACK</span>
+            TECH <span className="italic text-[#0ea5e9]">STACK</span>
           </motion.h2>
         </div>
 
@@ -72,16 +72,16 @@ export function Skills() {
               transition={{ delay: i * 0.05 }}
               whileHover={{ 
                 y: -8, 
-                backgroundColor: 'rgba(197,160,89,0.05)', 
-                borderColor: 'rgba(197,160,89,0.2)',
+                backgroundColor: 'rgba(14, 165, 233,0.05)', 
+                borderColor: 'rgba(14, 165, 233,0.2)',
               }}
               className="p-10 rounded-[24px] bg-[#0a0a0a] border border-white/5 flex flex-col items-center justify-center gap-6 group transition-all duration-500"
             >
               <div className="relative">
-                <div className="absolute inset-0 blur-xl opacity-0 group-hover:opacity-20 transition-opacity duration-500 bg-[#c5a059]" />
-                <skill.icon className="w-10 h-10 text-[#c5a059]/60 group-hover:text-[#c5a059] group-hover:scale-110 transition-all duration-500" />
+                <div className="absolute inset-0 blur-xl opacity-0 group-hover:opacity-20 transition-opacity duration-500 bg-[#0ea5e9]" />
+                <skill.icon className="w-10 h-10 text-[#0ea5e9]/60 group-hover:text-[#0ea5e9] group-hover:scale-110 transition-all duration-500" />
               </div>
-              <span className="font-sans text-[10px] text-[#f5f2ed]/30 uppercase tracking-[0.2em] group-hover:text-[#c5a059] transition-colors duration-500 font-medium">{skill.name}</span>
+              <span className="font-sans text-[10px] text-[#f5f2ed]/30 uppercase tracking-[0.2em] group-hover:text-[#0ea5e9] transition-colors duration-500 font-medium">{skill.name}</span>
             </motion.div>
           ))}
         </div>
@@ -89,3 +89,4 @@ export function Skills() {
     </section>
   );
 }
+

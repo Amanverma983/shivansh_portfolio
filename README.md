@@ -11,4 +11,4 @@
    `npm install`
 2. Run the app:
    `npm run dev`
-"# Inder-Dev---AI-Full-Stack-Developer-v.2" 
+"# Shivansh - AI/ML Undergraduate Portfolio"
